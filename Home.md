@@ -29,4 +29,3 @@ Navega a través de las diferentes secciones de nuestra Wiki para comprender a p
 
 > **Nota sobre recursos gráficos:** A lo largo de esta documentación se hace referencia a varios diagramas de bloques y topologías de red. Estos archivos gráficos se encuentran alojados en la carpeta `/imagenes` del repositorio principal de GitHub.
 
-![Banner IoT](https://raw.githubusercontent.com/Firewallrbn/AirQuality-WSN-Sabana/main/imagenes/banner.png) *Diagrama o imagen representativa del ecosistema IoT.*
