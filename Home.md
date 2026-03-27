@@ -1,10 +1,10 @@
-# Sistema de Monitoreo Ambiental IoT - "Sabana Centro Libre"
+# AirQuality-WSN-Sabana: Monitoreo IoT de Calidad del Aire
 
-Bienvenidos a la Wiki oficial del proyecto **Sabana Centro Libre**. Este espacio documenta de manera técnica y estructurada la arquitectura, requerimientos, diseño de red y decisiones de ingeniería implementadas para medir la calidad del aire en la región de Sabana Centro, Cundinamarca.
+Bienvenidos a la Wiki oficial del proyecto **AirQuality-WSN-Sabana**. Este espacio documenta de manera técnica y estructurada la arquitectura, requerimientos, diseño de red y decisiones de ingeniería implementadas para medir la calidad del aire en la región de Sabana Centro, Cundinamarca.
 
 ## 🌍 Información General del Proyecto
 
-* **Nombre del Proyecto:** Sistema de Monitoreo Ambiental IoT - "Sabana Centro Libre".
+* **Nombre del Proyecto:** AirQuality-WSN-Sabana: Monitoreo IoT de Calidad del Aire.
 * **Ubicación de Implementación:** Municipios de Cota, Tabio y Tenjo (Sabana Centro, Cundinamarca, Colombia).
 * **Propósito Central:** Medición de telemetría en tiempo real de material particulado (Humo/PM2.5), Temperatura y Humedad relativa utilizando una infraestructura de Red de Sensores Inalámbricos (WSN).
 * **Contexto de Desarrollo:** Proyecto académico de 5to semestre del programa de Ingeniería Informática.

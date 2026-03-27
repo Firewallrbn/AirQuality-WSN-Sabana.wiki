@@ -16,4 +16,4 @@
 * [6. Referencias Bibliográficas](6.-Referencias)
 
 ---
-*Wiki oficial de Sabana Centro Libre. Módulo de Redes de Sensores Inalámbricos (WSN).*
+*Wiki oficial de AirQuality-WSN-Sabana. Módulo de Redes de Sensores Inalámbricos (WSN).*
