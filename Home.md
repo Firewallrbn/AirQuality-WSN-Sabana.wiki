@@ -14,7 +14,7 @@ Bienvenidos a la Wiki oficial del proyecto **AirQuality-WSN-Sabana**. Este espac
 El diseño de la solución IoT fue concebido para responder satisfactoriamente a las siguientes restricciones y requerimientos de la ingeniería moderna de telecomunicaciones:
 1. **Bajo Consumo de Ancho de Banda:** Priorización de despliegue sobre zonas con infraestructura de comunicaciones limitada.
 2. **Escalabilidad:** Capacidad para incorporar nuevos municipios sin rediseñar el core del sistema.
-3. **Procesamiento Distribuido (Edge Computing):** Descargar la labor de formateo y validación de datos del servidor principal y enviarlo a los bordes de la red (SBCs).
+3. **Procesamiento Distribuido (Edge Computing):** Descargar la labor de formateo y validación de datos del servidor principal y enviarlo a los bordes de la red (MCUs).
 
 ## 🗂 Estructura de la Documentación
 
